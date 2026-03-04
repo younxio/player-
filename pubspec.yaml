@@ -1,0 +1,42 @@
+name: media_player
+description: A high-performance local-first media player using media_kit
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Media Kit - Core playback engine with VLC-grade format support
+  media_kit: ^1.1.10+1
+  media_kit_video: ^1.2.4
+  media_kit_libs_video: ^1.0.4
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  
+  # Database - SQLite for local indexing
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.2
+  path: ^1.8.3
+  path_provider: ^2.1.1
+  
+  # File system operations
+  file_picker: ^6.1.1
+  
+  # Utilities
+  intl: ^0.18.1
+  
+  # Window management for desktop (fullscreen, aspect ratio, always on top)
+  window_manager: ^0.3.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
